@@ -1,0 +1,5 @@
+{"timestamp":"2026-12-23T10:02:00Z","source":"192.0.2.10","account":"demo-admin","outcome":"failure"}
+{"timestamp":"2026-12-23T10:00:00Z","source":"192.0.2.10","account":"demo-admin","outcome":"failure"}
+{"timestamp":"2026-12-23T10:04:00Z","source":"192.0.2.10","account":"demo-admin","outcome":"failure"}
+{"timestamp":"2026-12-23T10:05:00Z","source":"192.0.2.10","account":"demo-admin","outcome":"success"}
+{"timestamp":"2026-12-23T10:06:00Z","source":"198.51.100.7","account":"demo-reader","outcome":"success"}
